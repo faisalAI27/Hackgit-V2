@@ -1,0 +1,8 @@
+{
+  "doc_type": "income_certificate",
+  "fields": {
+    "full_name": "Sara Khan",
+    "national_id": "NID-111",
+    "monthly_income": 520
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "doc_type": "RENT_AGREEMENT",
+  "fields": {
+    "name": "Omar Ali",
+    "address": "House 10, Lahore",
+    "date": "2026-01-10"
+  }
+}

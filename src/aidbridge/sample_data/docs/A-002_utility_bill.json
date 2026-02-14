@@ -1,0 +1,8 @@
+{
+  "doc_type": "UTILITY_BILL",
+  "fields": {
+    "bill_name": "Omar Ali",
+    "bill_address": "House 10, Lahore",
+    "date": "2026-02-14"
+  }
+}

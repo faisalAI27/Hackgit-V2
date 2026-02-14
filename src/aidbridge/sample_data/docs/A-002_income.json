@@ -1,0 +1,8 @@
+{
+  "doc_type": "income_certificate",
+  "fields": {
+    "full_name": "Omar Ali",
+    "national_id": "NID-222",
+    "monthly_income": 1800
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "doc_type": "UTILITY_BILL",
+  "fields": {
+    "bill_name": "Sara Khan",
+    "bill_address": "Street 1, Karachi",
+    "date": "2026-02-14"
+  }
+}

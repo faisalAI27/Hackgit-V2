@@ -1,0 +1,21 @@
+# Python cache/build artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Virtual envs
+.venv/
+venv/
+
+# Local env/config
+.env
+
+# Local runtime/state artifacts
+.coverage
+aidbridge.db
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/

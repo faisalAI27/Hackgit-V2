@@ -1,0 +1,7 @@
+{
+  "doc_type": "identity_card",
+  "fields": {
+    "full_name": "Omar Ali",
+    "national_id": "NID-222"
+  }
+}

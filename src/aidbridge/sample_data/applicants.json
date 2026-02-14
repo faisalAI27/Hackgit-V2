@@ -1,0 +1,54 @@
+[
+  {
+    "id": "A-001",
+    "full_name": "Sara Khan",
+    "cnic": "12345-1234567-1",
+    "phone": "03001234567",
+    "address": "Street 1, Karachi",
+    "city": "Karachi",
+    "household_size": 5,
+    "family_members_count": 5,
+    "dependents_count": 3,
+    "housing_status": "rent",
+    "monthly_rent_amount": 18000,
+    "monthly_income_claimed": 500,
+    "income_source": "daily_wage",
+    "aid_category": "food",
+    "requested_amount": 3000,
+    "reason_text": "Need food support for household",
+    "data_processing_consent": true,
+    "verification_consent": true,
+    "urgent_medical": true,
+    "medical_flag": true,
+    "documents": [
+      "docs/A-001_cnic_front.json",
+      "docs/A-001_utility_bill.json"
+    ]
+  },
+  {
+    "id": "A-002",
+    "full_name": "Omar Ali",
+    "cnic": "54321-7654321-9",
+    "phone": "03111222333",
+    "address": "House 10, Lahore",
+    "city": "Lahore",
+    "household_size": 3,
+    "family_members_count": 3,
+    "dependents_count": 1,
+    "housing_status": "rent",
+    "monthly_rent_amount": 22000,
+    "monthly_income_claimed": 2300,
+    "income_source": "private_job",
+    "aid_category": "rent",
+    "requested_amount": 20000,
+    "reason_text": "Need temporary rent support",
+    "data_processing_consent": true,
+    "verification_consent": true,
+    "medical_flag": false,
+    "documents": [
+      "docs/A-002_cnic_front.json",
+      "docs/A-002_utility_bill.json",
+      "docs/A-002_rent_agreement.json"
+    ]
+  }
+]

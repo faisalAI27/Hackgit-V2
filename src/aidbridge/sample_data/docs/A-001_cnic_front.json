@@ -1,0 +1,8 @@
+{
+  "doc_type": "CNIC_FRONT",
+  "fields": {
+    "name": "Sara Khan",
+    "cnic": "12345-1234567-1",
+    "address": "Street 1, Karachi"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "doc_type": "CNIC_FRONT",
+  "fields": {
+    "name": "Omar Ali",
+    "cnic": "54321-7654321-9",
+    "address": "House 10, Lahore"
+  }
+}
